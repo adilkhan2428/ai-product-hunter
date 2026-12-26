@@ -1,0 +1,24 @@
+[project]
+name = "ai-product-hunter"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "adilkhan2428", email = "adilkha2428@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "httpx>=0.29.0",
+    "openai>=3.76.1",
+    "pandas>=3.1.2",
+    "pydantic>=2.14.4",
+    "python-dotenv>=1.2.5",
+    "streamlit>=1.69.0",
+]
+
+[project.scripts]
+ai-product-hunter = "ai_product_hunter:main"
+
+[build-system]
+requires = ["uv_build>=0.13.13,<0.14.0"]
+build-backend = "uv_build"
